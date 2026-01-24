@@ -1,6 +1,5 @@
 # Docker Demo – Python Container
-This repository demonstrates running a Python script inside a Docker container
-without using a Dockerfile.
+This repository demonstrates running a Python script inside a Docker container using a Dockerfile and mounted volumes.
 
 ## Run command
 ```bash
